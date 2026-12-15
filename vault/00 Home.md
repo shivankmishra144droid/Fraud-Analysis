@@ -9,6 +9,7 @@ A fraud model flags suspicious card transactions → an LLM agent investigates l
 - [[PROGRESS]]: where we are, what's next
 - [[Master Plan]]: every phase and step, with the why
 - [[How We Work]]: the step loop and the vault rules
+- [[Study Guide]]: what to read alongside the code, phase by phase
 - [[Interview Q&A]]: your answers, written as you go
 
 ## Knowledge
