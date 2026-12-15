@@ -17,3 +17,4 @@ Back to [[00 Home]]. Write each answer in your own words once the step that teac
 10. How would this change in a real bank (real-time scale, label delay, regulation)? *(1.5, 3.1)*
 11. What is training/serving skew and how did you test for it? *(3.1)*
 12. Why can precision at 100 alerts/day never exceed ~11% on this data? *(1.2)*
+13. What data-quality problems did you find before modelling, and how did you handle them? *(1.1)*
