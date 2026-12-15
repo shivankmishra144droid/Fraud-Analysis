@@ -1,5 +1,1 @@
-{
-  "alwaysUpdateLinks": true,
-  "newLinkFormat": "shortest",
-  "attachmentFolderPath": "Results"
-}
+{"alwaysUpdateLinks": true, "newLinkFormat": "shortest", "attachmentFolderPath": "/", "newFileLocation": "folder", "newFileFolderPath": "Milestones"}

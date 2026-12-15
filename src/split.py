@@ -2,7 +2,7 @@
 
 Run:  .venv\\Scripts\\python.exe -m src.split      (prints sizes, writes reports/split.md)
 
-The rule (vault/Decisions/D04):
+The rule (vault/Milestones/02 Time-based split.md):
     train      = transactions up to and including 2020-03-31
     validation = 2020-04-01 until the end of the Kaggle train file (2020-06-21 12:13)
     test       = the Kaggle test file (2020-06-21 12:14 -> 2020-12-31)

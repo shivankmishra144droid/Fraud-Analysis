@@ -9,7 +9,7 @@ LIBS = ["pandas", "duckdb", "pyarrow", "sklearn", "lightgbm", "shap", "networkx"
 
 
 def test_python_version():
-    # LightGBM/SHAP wheels lag new Python releases, so we pin 3.11 (vault/Decisions/D02).
+    # LightGBM/SHAP wheels lag new Python releases, so we pin 3.11 (vault/Milestones/01 Setup & data cleaning.md).
     assert sys.version_info[:2] == (3, 11)
 
 

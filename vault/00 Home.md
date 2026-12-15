@@ -1,20 +1,21 @@
----
-tags: [home]
----
 # Fraud Alert Investigation Assistant
 
-A fraud model flags suspicious card transactions → an LLM agent investigates like an analyst → a human decides.
+A LightGBM fraud model flags suspicious card transactions in real time (FastAPI).
+SHAP turns each score into plain-English reasons.
+A local LLM agent (Ollama) investigates each alert with read-only tools and drafts a cited case note.
+An analyst reviews it in Streamlit and decides: the human keeps the final call.
+Built on a public simulated dataset (1.85M transactions), with leakage-safe features and honest evaluation.
 
-## Start here
-- [[PROGRESS]]: where we are, what's next
-- [[Master Plan]]: every phase and step, with the why
-- [[How We Work]]: the step loop and the vault rules
-- [[Study Guide]]: what to read alongside the code, phase by phase
-- [[Interview Q&A]]: your answers, written as you go
+## Milestones
+| # | Milestone | Status |
+|---|---|---|
+| 01 | [[01 Setup & data cleaning]] | ✅ done |
+| 02 | [[02 Time-based split]] | ✅ done |
+| 03 | Feature engineering (point-in-time + merchant graph) | ⏭ next |
+| 04 | Model training, threshold & SHAP reasons | planned |
+| 05 | Agent: tools, loop & guardrails | planned |
+| 06 | Real-time API & analyst app | planned |
+| 07 | Evaluation (hand labels, prompts, LLM judge) | planned |
+| 08 | Polish: README, demo, resume | planned |
 
-## Knowledge
-- Decisions: `Decisions/` (D01…D15, see the register in [[Master Plan]])
-- Concepts: `Concepts/`
-- Step logs: `Log/`
-- Results: `Results/` (start with [[Data profile]])
-- Code map: *(Graphify GRAPH_REPORT link added at step 1.10)*
+Also: [[Interview Q&A]] · [[Glossary]]

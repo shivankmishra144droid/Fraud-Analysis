@@ -2,7 +2,7 @@
 
 Run:  .venv\\Scripts\\python.exe -m src.clean
 
-Why one combined file (vault/Decisions/D04): customers in fraudTest have history in
+Why one combined file (vault/Milestones/02 Time-based split.md): customers in fraudTest have history in
 fraudTrain. Features like "average amount so far" must see that history, so we keep
 both files together, sorted by time, and split by date later.
 """
