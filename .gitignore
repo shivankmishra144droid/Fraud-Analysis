@@ -1,0 +1,25 @@
+# Data is never committed (size + it's a third-party dataset)
+data/
+*.csv
+*.parquet
+*.zip
+!eval/labels.csv
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local logs / databases
+*.sqlite
+*.jsonl
+*.log
+
+# Obsidian per-device UI state (settings are shared, layout is not)
+vault/.obsidian/workspace*.json
+vault/.obsidian/cache
+
+# Secrets: never commit
+kaggle.json
+.env

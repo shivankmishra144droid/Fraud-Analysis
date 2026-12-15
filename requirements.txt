@@ -1,0 +1,28 @@
+# Python 3.11 (see vault/Decisions/D02). Top-level packages pinned so results are reproducible.
+# Install: uv venv --python 3.11 .venv ; uv pip install -r requirements.txt
+
+# Data
+pandas==3.1.2          # dataframes, rolling time windows
+duckdb==2.0.1          # fast SQL over CSV/Parquet files
+pyarrow==26.0.1        # Parquet read/write
+
+# Model + explanations
+scikit-learn==1.9.1    # logistic regression baseline, metrics
+lightgbm==4.7.0        # main fraud model (gradient boosting)
+shap==0.51.0           # per-alert reason codes
+networkx==3.6.1        # card-merchant graph
+matplotlib==3.11.2     # plots for reports/
+
+# Serving + app
+fastapi==0.168.1       # POST /score API
+uvicorn==0.57.0        # server that runs FastAPI
+httpx==0.29.0          # replay client + API tests
+pydantic==2.14.4       # request and case-note validation
+streamlit==1.68.0      # analyst review app + monitoring
+
+# Agent
+ollama==0.6.5          # client for the local LLM
+rank-bm25==0.2.2       # keyword retrieval over fraud red-flag rules
+
+# Tests
+pytest==9.2.0
