@@ -15,5 +15,5 @@ A fraud model flags suspicious card transactions → an LLM agent investigates l
 - Decisions: `Decisions/` (D01…D15, see the register in [[Master Plan]])
 - Concepts: `Concepts/`
 - Step logs: `Log/`
-- Results: `Results/`
+- Results: `Results/` (start with [[Data profile]])
 - Code map: *(Graphify GRAPH_REPORT link added at step 1.10)*

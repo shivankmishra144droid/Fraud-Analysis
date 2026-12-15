@@ -18,3 +18,5 @@ Back to [[00 Home]]. Write each answer in your own words once the step that teac
 11. What is training/serving skew and how did you test for it? *(3.1)*
 12. Why can precision at 100 alerts/day never exceed ~11% on this data? *(1.2)*
 13. What data-quality problems did you find before modelling, and how did you handle them? *(1.1)*
+14. What patterns separate fraud from legit in this data, and how did you avoid peeking at the test set while finding them? *(1.2)*
+15. What's unrealistic about this simulated dataset, and how does it affect your results? *(1.2)*
