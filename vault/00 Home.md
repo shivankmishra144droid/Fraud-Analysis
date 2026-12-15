@@ -11,8 +11,8 @@ Built on a public simulated dataset (1.85M transactions), with leakage-safe feat
 |---|---|---|
 | 01 | [[01 Setup & data cleaning]] | ✅ done |
 | 02 | [[02 Time-based split]] | ✅ done |
-| 03 | Feature engineering (point-in-time + merchant graph) | 🔨 in progress (1.4 done) |
-| 04 | Model training, threshold & SHAP reasons | planned |
+| 03 | [[03 Feature engineering]] | ✅ done |
+| 04 | Model training, threshold & SHAP reasons | ⏭ next |
 | 05 | Agent: tools, loop & guardrails | planned |
 | 06 | Real-time API & analyst app | planned |
 | 07 | Evaluation (hand labels, prompts, LLM judge) | planned |
